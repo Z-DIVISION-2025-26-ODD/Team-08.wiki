@@ -49,4 +49,3 @@
 | **6** | **Power Supply** | Battery Pack | AC to DC Adapter (Power Adapter) | USB Power Supply | Solar Power System | Regulated DC Power Supply (Bench Supply) |
 | **7** | **Body** | Acrylic Sheet Cover | Aluminum Frame / Casing | Plastic | Wooden Body Cover | Metal |
 | **8** | **Motors** | DC Motor | Servo Motor | Stepper Motor | Vibration Motor | Brushless DC (BLDC) Motor |
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/25f9cd73-6996-4a8f-b0c3-8c179831338e" />
